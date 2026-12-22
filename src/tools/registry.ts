@@ -31,7 +31,7 @@ export const TOOL_REGISTRY: readonly StudioTool[] = [
     id: 'image',
     title: 'Image',
     route: '/image',
-    status: 'preview',
+    status: 'live',
     shortLabel: 'Stills',
     tagline: 'Composed frames with tungsten light control',
     description:
