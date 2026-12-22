@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #08090c;
+  --color-stage: #101218;
+  --color-stage-elevated: #151821;
+  --color-stage-hover: #1b1f2a;
+  --color-hairline: #232734;
+  --color-hairline-strong: #323748;
+  --color-studio-text: #f4f4f6;
+  --color-studio-muted: #9a9fab;
+  --color-studio-dim: #6f7583;
+  --color-amber-accent: #e5a93c;
+  --color-amber-soft: #f0bc5e;
+  --color-amber-deep: #3d2c10;
+
+  --font-display: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--color-obsidian);
+    color: var(--color-studio-text);
+    font-family: var(--font-sans);
+    overflow-x: clip;
+    min-height: 100%;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  #root {
+    min-height: 100dvh;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-amber-accent);
+    outline-offset: 2px;
+  }
+}
+
+.studio-grain {
+  background-image: radial-gradient(
+    rgba(244, 244, 246, 0.03) 1px,
+    transparent 0
+  );
+  background-size: 24px 24px;
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
